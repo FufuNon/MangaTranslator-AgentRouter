@@ -1,0 +1,2 @@
+# MangaTranslator-AgentRouter
+AUTHOR: Meangrinch
